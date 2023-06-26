@@ -19,10 +19,10 @@ The objective of this project is to design and develop a standard protocol for f
 
 
 ## More about this project
-[Team Agreements](docs/agreements)
+[Team Agreements](agreements/agreements)
 
-[Important Links](docs/links)
+[Important Links](links/links)
 
-[About our team members](docs/members)
+[About our team members](members/members)
 
-[Meetings and Daily SCRUM](docs/meetings)
+[Meetings and Daily SCRUM](meetings/meetings)
