@@ -19,7 +19,7 @@ The objective of this project is to design and develop a standard protocol for f
 
 
 ## More about this project
-[Team Agreements](agreements/agreements)
+[Team Agreements](docs/agreements)
 
 [Important Links](links/links)
 
