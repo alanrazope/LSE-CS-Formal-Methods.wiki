@@ -7,13 +7,13 @@
 ...
 
 
-## Project Management:
+## Project Management
 ...
 
 
-## Document standards:
+## Document standards
 ...
 
 
-## Extras:
+## Extras
 ...
