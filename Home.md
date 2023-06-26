@@ -24,3 +24,5 @@ The objective of this project is to design and develop a standard protocol for f
 [Important Links](docs/links)
 
 [About our team members](docs/members)
+
+[Meetings and Daily SCRUM](docs/meetings)
