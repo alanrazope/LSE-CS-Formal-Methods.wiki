@@ -1,0 +1,12 @@
+![](https://static.vecteezy.com/system/resources/previews/013/435/529/non_2x/horizontal-blurred-iridescent-background-of-gentle-color-multicolor-gradient-pastel-purple-pink-and-blue-illustration-of-glowing-flowing-spots-vector.jpg)
+
+# Meetings and Daily SCRUM
+
+
+***
+## [26/06 - Team meeting](26JUN/26JUN)
+- Team member information
+- Problem definition
+- Objective definition
+- SCOPE
+- Project management tools
