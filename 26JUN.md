@@ -17,6 +17,9 @@
 * Reporte de plan de proyecto.
 * Pasar requerimientos de pdf a Excel y dividir por formato.
 
+
+
+***
 ### Problem definition
 The development of software versions for motors require to configure the FADEC
 (component) which functions as the brain of the motor. Functionalities are
