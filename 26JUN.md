@@ -17,7 +17,7 @@
 * Reporte de plan de proyecto.
 * Pasar requerimientos de pdf a Excel y dividir por formato.
 
-# Problem definition
+### Problem definition
 The development of software versions for motors require to configure the FADEC
 (component) which functions as the brain of the motor. Functionalities are
 required to be implemented for it to be operational. These requirements are
@@ -35,7 +35,7 @@ KEY IDEAS:
 - Requirements are not always fully clear.
 - SAFETY AS A PRIORITY.
 
-# Project Objectives
+### Project Objectives
 1. Reduce time spent over 50% to process the high-level requirements into
 low-level requirements.
 2. Define standardization rules to process the high-level requirements into
