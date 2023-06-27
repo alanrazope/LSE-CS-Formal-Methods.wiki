@@ -8,5 +8,11 @@
 - Team member information
 - Problem definition
 - Objective definition
-- SCOPE
 - Project management tools
+
+***
+## [27/06 - Team meeting](27JUN/27JUN)
+- SCOPE
+- Project Constraints
+- Doubts
+- Presentation definition
