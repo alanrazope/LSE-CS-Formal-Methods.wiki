@@ -3,6 +3,10 @@
 # Team Agreements
 
 
+## Problem definition
+
+
+
 ## Teamwork
 ...
 
