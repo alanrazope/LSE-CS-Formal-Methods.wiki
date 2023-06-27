@@ -3,46 +3,40 @@
 # 26/06/2023 - TEAM MEETING
 
 ## AGENDA
-- Team member information
-- Problem definition
-- Objective definition
 - SCOPE
-- Project management tools
+- Project Constraints
+- Doubts
+- Presentation definition
 
 ## TO DO
-* Enfoque en estandarización. 
 * Definir entregables. 
-* Terminar de enlistar pendientes en Github.
-* Reporte de situación problema.
 * Reporte de plan de proyecto.
 * Pasar requerimientos de pdf a Excel y dividir por formato.
-
+* Ajustar template de presentación del viernes.
 
 
 ***
 ## MEETING NOTES
-### Problem definition
-The development of software versions for motors require to configure the FADEC
-(component) which functions as the brain of the motor. Functionalities are
-required to be implemented for it to be operational. These requirements are
-manually described and translated from natural language to formal language.
-Therefore, this process is not only tedious and time-consuming, but there are also
-some requirements that are not fully clear to understand and may cause
-problems that could compromise the whole system due to the lack of a standard
-protocol or format for these requirements. This is a critical software because it is
-embedded within the FADEC.
-KEY IDEAS:
-- Requirements manually described in natural language.
-- NO Standard Protocol for requirements.
-- Requirements manually translated to formal language.
-- Time-consuming process.
-- Requirements are not always fully clear.
-- SAFETY AS A PRIORITY.
+### Scope
+For this project two deliverables are proposed:
+- A manual that works as a Standard Work Document where the
+standardization rules and process are going to be explained and
+documented.
+- A script that will works as a prototype standardization rules
+implementation to test the rules defined previously.
 
-### Project Objectives
-1. Reduce time spent over 50% to process the high-level requirements into
-low-level requirements.
-2. Define standardization rules to process the high-level requirements into
-low-level requirements.
-3. Develop a prototype script to implement the standardization rules and test
-it.
+### Constraints
+The main constraint in this project is time. The team has approximately 7
+weeks to complete the objectives and deliver the final product in a
+presentation that will take place on August 11th of the present year.
+The goal is to complete the project at hand before the final week of the
+Lean Summer Experience to be able to test and get it approved by the
+supervisors of the project in order to make changes if needed before the
+final presentation.
+
+
+***
+### DOUBTS:
+¿Quiénes participaron originalmente en el proyecto? 
+RESPONDIÓ **ALLAN RODRÍGUEZ**
+> Este proyecto lo empecé a desarrollar yo desde el 2020, y por proyecto me refiero a la generación de modelos formales y la traducción de sus reqs, el año pasado unimos a **Omar Sagrero**, en ese entonces como intern, que también me apoyo en generación de modelos y traducción. a quienes les reportamos esto aquí en GEIQ, es a **Mariana Sosa** y **Pablo Ordonez**, 2 CTHs pero que como tal no le han metido mano a los modelos y reqs, mas guía a alto nivel y para reporteo de metricas y avances con la gente de US. Así que como tal meterle mano sería Omar y yo, PERO todo esto ha sido manual, lo que ustedes harían seria automatizarlo, y pues eso no se ha hecho hasta el día de hoy. 
