@@ -13,13 +13,4 @@
 - Project management tools
 
 ## MEETING NOTES
-
-### Team member information
-Alan Razo
-- 22
-- hastsd
-
-Jorge de León
-- 
-
-Sarah Martínez
+Enfoque en estandarización. Definir entregables. 
