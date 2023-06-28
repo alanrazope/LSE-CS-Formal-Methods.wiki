@@ -3,46 +3,33 @@
 # 28/06/2023 - TEAM MEETING
 
 ## AGENDA
-- Team member information
-- Problem definition
-- Objective definition
-- SCOPE
-- Project management tools
+- PRESENTATION ORDER
+- TO DO
+- Report corrections
 
 ## TO DO
-* Enfoque en estandarización. 
-* Definir entregables. 
-* Terminar de enlistar pendientes en Github.
-* Reporte de situación problema.
-* Reporte de plan de proyecto.
-* Pasar requerimientos de pdf a Excel y dividir por formato.
-
+* Tabla de alcance
+* Pedir tiempos del proceso
+* Importancia del proyecto
+* Contexto en lenguaje humano
+* Target sheet
 
 
 ***
 ## MEETING NOTES
-### Problem definition
-The development of software versions for motors require to configure the FADEC
-(component) which functions as the brain of the motor. Functionalities are
-required to be implemented for it to be operational. These requirements are
-manually described and translated from natural language to formal language.
-Therefore, this process is not only tedious and time-consuming, but there are also
-some requirements that are not fully clear to understand and may cause
-problems that could compromise the whole system due to the lack of a standard
-protocol or format for these requirements. This is a critical software because it is
-embedded within the FADEC.
-KEY IDEAS:
-- Requirements manually described in natural language.
-- NO Standard Protocol for requirements.
-- Requirements manually translated to formal language.
-- Time-consuming process.
-- Requirements are not always fully clear.
-- SAFETY AS A PRIORITY.
+### Presentation
 
-### Project Objectives
-1. Reduce time spent over 50% to process the high-level requirements into
-low-level requirements.
-2. Define standardization rules to process the high-level requirements into
-low-level requirements.
-3. Develop a prototype script to implement the standardization rules and test
-it.
+Slide 1:
+- cover
+
+Slide 2:
+- team members
+
+Slide 3:
+- what are formal methods?
+- What is the current process?
+- Technical concepts to natural language.
+
+Slide 4:
+- What is the problem then?
+- What are we trying to do to help?
