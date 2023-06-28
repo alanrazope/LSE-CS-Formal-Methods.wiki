@@ -16,3 +16,9 @@
 - Project Constraints
 - Doubts
 - Presentation definition
+
+***
+## [28/06 - Team meeting](28JUN/28JUN)
+- PRESENTATION ORDER
+- TO DO
+- Report corrections
